@@ -1,0 +1,6 @@
+{
+  "user": "workorder_app",
+  "password": "请填写数据库密码",
+  "database": "workorder",
+  "socketPath": "/tmp/mysql.sock"
+}

@@ -1,0 +1,29 @@
+{
+  "_说明": "复制本文件为 wechat.json 并填写真实值。wechat.json 含密钥，切勿提交到代码仓库或发给他人。",
+  "appId": "wx0000000000000000",
+  "appSecret": "在这里填AppSecret",
+  "callbackBaseUrl": "https://wo.example.com",
+  "scope": "snsapi_userinfo",
+  "_scope说明": "snsapi_base=静默只拿openid；snsapi_userinfo=需用户同意，可拿昵称头像。推荐 snsapi_userinfo。",
+  "subscribePage": "/",
+  "_subscribePage说明": "订阅通知卡片的点击跳转页，相对路径，一般填 / 即可。",
+  "templates": {
+    "_填写说明": "在公众号后台「订阅通知」里选用模板后，把模板ID填到 id。fields 左边是模板字段名(如 thing1/phrase2/time3)，右边是系统提供的逻辑值(order/title/location/remark/status/time)。字段名必须与后台模板完全一致，否则发送失败。同一模板ID会去重，只需订阅一次。",
+    "newTicket": {
+      "id": "",
+      "fields": { "thing1": "title", "thing2": "location", "thing3": "order", "thing4": "remark" }
+    },
+    "assigned": {
+      "id": "",
+      "fields": { "thing1": "title", "thing2": "location", "thing3": "order", "thing4": "remark" }
+    },
+    "completed": {
+      "id": "",
+      "fields": { "thing1": "title", "thing2": "location", "thing3": "order", "thing4": "remark" }
+    },
+    "closed": {
+      "id": "",
+      "fields": { "thing1": "title", "thing2": "location", "thing3": "order", "thing4": "remark" }
+    }
+  }
+}
